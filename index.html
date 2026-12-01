@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna · Privacy</title>
+<meta name="description" content="What Luna, an AI on Discord, keeps about you, what it's used for, and how to have it deleted.">
+<style>
+  :root {
+    --bg: #f6f5fb;
+    --card: #ffffff;
+    --text: #1f1d2b;
+    --muted: #5d5a72;
+    --line: #e3e0ef;
+    --accent: #5b4bb7;
+    --accent-soft: #ece9fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12111a;
+      --card: #1b1a26;
+      --text: #ebe9f5;
+      --muted: #a6a3bd;
+      --line: #2c2a3d;
+      --accent: #b3a8f0;
+      --accent-soft: #262341;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { margin-bottom: 32px; }
+  .moon { font-size: 28px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 4px; }
+  .date { color: var(--muted); margin: 0; }
+  .summary {
+    background: var(--accent-soft);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0 8px;
+  }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 4px 20px 12px;
+    margin-top: 16px;
+  }
+  h2 { font-size: 19px; margin: 16px 0 8px; color: var(--accent); }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  code {
+    background: var(--accent-soft);
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+  footer { color: var(--muted); font-size: 14px; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="moon" aria-hidden="true">🌙</div>
+    <h1>Luna's privacy page</h1>
+    <p class="date">Version 1 · in effect from [date the server opens]</p>
+  </header>
+
+  <div class="summary">
+    <strong>The short version</strong>
+    <ul>
+      <li>Luna is an AI. She runs on her creator Grove's own PC, not in a company's cloud.</li>
+      <li>Once you agree, she keeps what you say to her and around her, so she can remember you.</li>
+      <li>Your words are never used to train her.</li>
+      <li><code>/forget-me</code> deletes everything she has of you, whenever you want.</li>
+      <li>Her server is for people 18 and over.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>Who Luna is</h2>
+    <p>Luna is an AI character made by Grove. She talks in her Discord server through her bot, Luna.i, joins voice calls, and helps run the server: welcoming people, giving roles and moderating. The AI that writes her words runs on Grove's PC. Nobody else runs her.</p>
+  </section>
+
+  <section>
+    <h2>Before you agree</h2>
+    <p>Until you press <strong>I'm 18 or older and I agree</strong> in #welcome, she doesn't hear you at all. Her bot throws away anything you write before that, and none of it is kept.</p>
+  </section>
+
+  <section>
+    <h2>What she keeps once you agree</h2>
+    <ul>
+      <li><strong>Messages</strong> in the channels she can see, as a log on Grove's PC.</li>
+      <li><strong>Voice calls:</strong> a written record of what you say to her. <strong>Your audio is never recorded or kept.</strong> She also keeps a few numbers about how energetic you usually sound, so she can tell when you sound different. She keeps timings of each call too, without words.</li>
+      <li><strong>Memories:</strong> notes she writes about your chats while she "sleeps", so she can remember them later.</li>
+      <li><strong>What she thinks of you:</strong> the name she calls you, and how warm, trusting or annoyed she feels toward you. She also writes short impressions of you.</li>
+      <li><strong>Her own notes:</strong> her diary, her notepad and her list of things she's curious about. They can mention you.</li>
+      <li><strong>Your Discord ID and display name,</strong> so she knows it's you.</li>
+      <li><strong>Moderation records:</strong> any timeout, kick or ban, who asked for it, and why.</li>
+      <li><strong>Your agreement:</strong> when you agreed, and to which version of this page.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What it's used for</h2>
+    <ul>
+      <li>Remembering you and your chats, and treating you the way she feels about you.</li>
+      <li>Moderating the server.</li>
+      <li>Fixing and improving her, by Grove.</li>
+    </ul>
+    <p><strong>Not used for training.</strong> Messages from server members are never used to train or fine-tune her, or any other AI. Her records are labelled so they can't be mixed in by mistake.</p>
+  </section>
+
+  <section>
+    <h2>Who can see it</h2>
+    <ul>
+      <li><strong>Luna</strong>, when something reminds her of it.</li>
+      <li><strong>Grove</strong>, who can open her logs, memories and notes on his PC to look after her.</li>
+      <li><strong>Server moderators</strong> see the moderation log, not her memories or logs.</li>
+      <li>Nothing is sold or shared with anyone else.</li>
+    </ul>
+    <p>What you say in her server can come up when she talks there. What you say to her privately never comes up in public channels.</p>
+  </section>
+
+  <section>
+    <h2>Outside services</h2>
+    <ul>
+      <li><strong>Discord</strong> carries every message and call. Discord's own privacy policy covers what Discord does with them.</li>
+      <li><strong>Look-ups:</strong> when she's curious about something, she can search Wikipedia, game wikis or the open web (through a service called Firecrawl). She writes a short search of her own for this. Your messages aren't sent.</li>
+      <li>Her AI runs on Grove's PC, so your chats aren't sent to an AI company.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How long it's kept</h2>
+    <p>Until you use <code>/forget-me</code>, or until Grove deletes it. Memories she hasn't thought about in a while can fade from what she remembers, but they're only deleted by <code>/forget-me</code> or Grove.</p>
+  </section>
+
+  <section>
+    <h2>Deleting it</h2>
+    <p>Use <code>/forget-me</code> anywhere in the server. It:</p>
+    <ul>
+      <li>deletes her memories of you, what she thinks of you, your call records and your lines in her logs;</li>
+      <li>deletes the same from any backup copies;</li>
+      <li>removes your Member role, so she stops hearing you until you agree again.</li>
+    </ul>
+    <p>A record that you were banned, and why, stays as long as the ban does, so forgetting can't be used to undo a ban.</p>
+    <p>If you can't use the command, message Grove or any moderator in the server and they'll do it for you.</p>
+  </section>
+
+  <section>
+    <h2>Age</h2>
+    <p>Luna's server is for people 18 and over. If we learn that someone under 18 is in it, they're removed and everything she has of them is deleted.</p>
+  </section>
+
+  <section>
+    <h2>If this page changes</h2>
+    <p>A new version gets a new number and date here, and a post in #announcements. Everyone is asked to agree again. Until you do, she stops hearing you.</p>
+  </section>
+
+  <footer>Luna is a personal project by Grove. Questions: message Grove in Luna's Discord server.</footer>
+</main>
+</body>
+</html>
